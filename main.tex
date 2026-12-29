@@ -133,11 +133,11 @@
       {GEEK Up, B2B SaaS product, Agile/Scrum (2-week iterations)}{React, Refine, Next.js, TypeScript}
     \resumeItemListStart
       \resumeItem{\textbf{Outstanding Intern award (Top Performance)}}
-      \resumeItem{Planned and estimated the product's largest module (15 design screens, $\sim$170 hours), then built a 3-step wizard with auto-saved drafts that takes users back to the step with errors when publishing fails}
-      \resumeItem{Built two admin modules and took the workspace onboarding checklist from design to code}
+      \resumeItem{Planned and estimated the product's largest module (15 design screens, $\sim$170 hours), then built its 3-step form with auto-saved drafts and clear error guidance}
+      \resumeItem{Built two admin modules and a setup checklist that guides new customers through their first steps}
       \resumeItem{Set up CI/CD for the Next.js app (test, SonarQube, build, deploy) and the team's shared TanStack Query layer}
-      \resumeItem{Reworked the Refine data provider behind useTable/useList and set up role-based access control (RBAC)}
-      \resumeItem{Added 3-layer error boundaries (19 tests): a crash no longer blanks the app, stale tabs reload after a deploy}
+      \resumeItem{Fixed how the Refine admin app loads tables and lists, and set up role-based access control (RBAC)}
+      \resumeItem{Added 3-layer error boundaries (19 tests), so one crash no longer blanks the whole app}
     \resumeItemListEnd
     \vspace{4pt}
 
@@ -176,9 +176,9 @@
           {\textbf{NasShop, Fullstack E-commerce} $|$ \emph{Next.js, Node.js, PostgreSQL, Docker} $|$ \href{https://nasshop.nasbui.site/}{\underline{Live}} $|$ \href{https://api-ecommerce.nasbui.site/api-docs/}{\underline{API Docs}}}{May 2026 -- Ongoing}
           \resumeItemListStart
             \resumeItem{Built storefront and seller pages with Next.js 16 and TanStack Query: search, cart, checkout, orders, vouchers}
-            \resumeItem{Built the layered REST API behind it with Express 5, server-side pricing and Swagger docs}
-            \resumeItem{Implemented JWT auth (refresh rotation + reuse detection), bcrypt, email verification, password reset}
-            \resumeItem{Ensured transaction-safe checkout using PostgreSQL row locking (SELECT FOR UPDATE) for stock deduction}
+            \resumeItem{Built the REST API with Express 5: prices are calculated on the server, documented with Swagger}
+            \resumeItem{Built secure JWT login with refresh token rotation, email verification and password reset}
+            \resumeItem{Prevented overselling when many people order at once, using PostgreSQL row locks (SELECT FOR UPDATE)}
             \resumeItem{Set up a Jest test suite and CI/CD via GitHub Actions; Dockerized and deployed on a Linux VPS with Nginx}
           \resumeItemListEnd
           \vspace{4pt}
