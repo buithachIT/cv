@@ -1,0 +1,228 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfglyphtounicode{similar}{007E} % copy the tilde as plain text
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\addtolength{\topmargin}{-0.15in}
+\addtolength{\textheight}{0.55in} % keep the resume on one page
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Bui Cong Thach} \\ \vspace{2pt}
+    {\large Full-stack Developer} \\ \vspace{2pt}
+    \small +84 776 711 376 $|$ \href{mailto:buithach.it@gmail.com}{\underline{buithach.it@gmail.com}} $|$
+    \href{https://nasbui.site/}{\underline{nasbui.site}} $|$
+    \href{https://github.com/buithachIT/}{\underline{github.com/buithachIT}} $|$ Ho Chi Minh, Viet Nam
+\end{center}
+
+
+%-----------OBJECTIVE-----------
+\section{Professional Summary}
+\small{\textbf{Product-minded fullstack developer}, strongest in \textbf{React, Next.js and TypeScript}, with hands-on \textbf{Node.js} and PostgreSQL. I clarify the user flow before writing code, and design for the moments when things go wrong.}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product Frontend Intern}{Sep 2026 -- Nov 2026}
+      {GEEK Up, B2B SaaS product, Agile/Scrum (2-week iterations)}{React, Refine, Next.js, TypeScript}
+    \resumeItemListStart
+      \resumeItem{\textbf{Outstanding Intern award (Top Performance)}}
+      \resumeItem{Planned and estimated the product's largest module (15 design screens, $\sim$170 hours), then built a 3-step wizard with auto-saved drafts that takes users back to the step with errors when publishing fails}
+      \resumeItem{Built two admin modules and took the workspace onboarding checklist from design to code}
+      \resumeItem{Set up CI/CD for the Next.js app (test, SonarQube, build, deploy) and the team's shared TanStack Query layer}
+      \resumeItem{Reworked the Refine data provider behind useTable/useList and set up role-based access control (RBAC)}
+      \resumeItem{Added 3-layer error boundaries (19 tests): a crash no longer blanks the app, stale tabs reload after a deploy}
+    \resumeItemListEnd
+    \vspace{4pt}
+
+    \resumeSubheading
+      {Frontend Developer (Contract)}{Sep 2025 -- Apr 2026}
+      {HTX Van Tai 9 (Transportation Cooperative 9)}{Team size: 3}
+    \resumeItemListStart
+      \resumeItem{Owned the entire frontend of a fleet management platform for a cooperative with 1,800 vehicles: vehicle profiles, ticketing, cash flow and per-vehicle expenses, while 2 backend developers built the API}
+      \resumeItem{Built \textbf{dashboards with RBAC}: separate permissions and views for managers, admins, drivers and accountants, using TanStack Query for caching}
+    \resumeItemListEnd
+    \vspace{4pt}
+
+    \resumeSubheading
+      {Fullstack Developer (Contract)}{Oct 2025 -- Feb 2026}
+      {Conte Interior $|$ \href{https://conte.vn}{\underline{conte.vn}}}{Team size: 1}
+    \resumeItemListStart
+      \resumeItem{Delivered a multi-language furniture showcase website with a \textbf{0.7s First Contentful Paint}, zero layout shift and a \textbf{96/100 Lighthouse Best Practices} score}
+      \resumeItem{Built a custom headless CMS for products and customer inquiries, with JWT login and role-based admin access}
+    \resumeItemListEnd
+    \vspace{4pt}
+
+    \resumeSubheading
+      {Fullstack Developer Intern}{Apr 2025 -- Jul 2025}
+      {Trustify Technology}{}
+    \resumeItemListStart
+      \resumeItem{Built a headless e-commerce app with Next.js, GraphQL and WooCommerce under senior mentorship}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{NasShop, Fullstack E-commerce} $|$ \emph{Next.js, Node.js, PostgreSQL, Docker} $|$ \href{https://nasshop.nasbui.site/}{\underline{Live}} $|$ \href{https://api-ecommerce.nasbui.site/api-docs/}{\underline{API Docs}}}{May 2026 -- Ongoing}
+          \resumeItemListStart
+            \resumeItem{Built storefront and seller pages with Next.js 16 and TanStack Query: search, cart, checkout, orders, vouchers}
+            \resumeItem{Built the layered REST API behind it with Express 5, server-side pricing and Swagger docs}
+            \resumeItem{Implemented JWT auth (refresh rotation + reuse detection), bcrypt, email verification, password reset}
+            \resumeItem{Ensured transaction-safe checkout using PostgreSQL row locking (SELECT FOR UPDATE) for stock deduction}
+            \resumeItem{Set up a Jest test suite and CI/CD via GitHub Actions; Dockerized and deployed on a Linux VPS with Nginx}
+          \resumeItemListEnd
+          \vspace{4pt}
+
+      \resumeProjectHeading
+          {\textbf{Order Management CRM} $|$ \emph{Next.js, Supabase, Meta Graph API, Claude API}}{2026}
+          \resumeItemListStart
+            \resumeItem{Side project built with Claude Code: one system for a clothing shop's Messenger, livestream and manual orders}
+            \resumeItem{Turned Messenger chats into structured orders with the Claude API, flagging missing details and duplicates}
+            \resumeItem{Directed AI coding agents with written task briefs, code conventions and automated tests}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Saigon University}{Ho Chi Minh, Viet Nam}
+      {Engineer's Degree in Information Technology}{Aug 2021 -- Mar 2026}
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Frontend}{: HTML5, CSS3 (Sass/Responsive Design), JavaScript (ES6+), TypeScript, React.js, Next.js (App Router), Tailwind CSS, Ant Design, shadcn/ui, TanStack Query, Context API, GraphQL} \\
+     \textbf{Backend \& Database}{: Node.js, Express, Prisma ORM, MySQL, PostgreSQL, JWT, REST API, Swagger/OpenAPI} \\
+     \textbf{Testing \& Tools}{: Jest/Vitest, React Testing Library, Git, Figma} \\
+     \textbf{DevOps (Basic)}{: Docker, Nginx, PM2, Linux VPS Management}
+    }}
+ \end{itemize}
+
+
+%-----------LANGUAGES-----------
+\section{Languages}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{English}{: Professional technical reading and writing}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
